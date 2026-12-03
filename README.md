@@ -13,7 +13,6 @@ Install and configure Sysmon on supported Windows hosts.
 roles:
   - name: dotknewt.ludus_sysmon
     src: https://github.com/dotknewt/ludus_sysmon
-    version: 2.0.0
 collections:
   - name: ansible.windows
   - name: community.windows
