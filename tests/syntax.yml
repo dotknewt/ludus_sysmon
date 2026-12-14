@@ -17,4 +17,4 @@
     ludus_sysmon_installer_version: '15.22'
     ludus_sysmon_eventlog_maxsize_gigabyte: 1
   roles:
-    - role: dotknewt.ludus_sysmon
+    - role: '{{ playbook_dir | dirname }}'
