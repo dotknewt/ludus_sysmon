@@ -42,12 +42,12 @@ argument_specs:
       ludus_sysmon_installer_version:
         type: str
         required: false
-        default: "15.22"
+        default: "15.3"
         description: Version of the bundled files/sysmon.zip archive. Assumed to match the archive; ignored when ludus_sysmon_download_latest is true.
       ludus_sysmon_archive_sha256sum:
         type: str
         required: false
-        default: "00ecf1b46aec99299d3ae0bca79dc621458bd014b20b509d7c5c8e8c8611aa54"
+        default: "87b176c29e4be8a943136d5eec5ff1a2bc0089778722597b6d67caf1317dd2e1"
         description: SHA256 checksum of the bundled files/sysmon.zip archive; ignored when ludus_sysmon_download_latest is true.
       ludus_sysmon_eventlog_maxsize_gigabyte:
         type: int

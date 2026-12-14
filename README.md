@@ -31,8 +31,8 @@ role_vars:
   # ludus_sysmon_config_source:
   ludus_sysmon_installer_url: https://download.sysinternals.com/files/Sysmon.zip
   ludus_sysmon_download_latest: false
-  ludus_sysmon_installer_version: '15.22'
-  ludus_sysmon_archive_sha256sum: 00ecf1b46aec99299d3ae0bca79dc621458bd014b20b509d7c5c8e8c8611aa54
+  ludus_sysmon_installer_version: '15.3'
+  ludus_sysmon_archive_sha256sum: 87b176c29e4be8a943136d5eec5ff1a2bc0089778722597b6d67caf1317dd2e1
   ludus_sysmon_eventlog_maxsize_gigabyte: 1
 ```
 
@@ -47,8 +47,8 @@ role_vars:
 | `ludus_sysmon_config_source` | str | `computed` | no | XML file for Sysmon configuration. Defaults to the first file found for ludus_sysmon_config_file in the role's files. |
 | `ludus_sysmon_installer_url` | str | `https://download.sysinternals.com/files/Sysmon.zip` | no | URL to the Sysmon.zip installer archive when ludus_sysmon_download_latest is true. |
 | `ludus_sysmon_download_latest` | bool | `false` | no | Download the latest archive without checksum verification instead of using files/sysmon.zip. |
-| `ludus_sysmon_installer_version` | str | `15.22` | no | Version of the bundled files/sysmon.zip archive. Assumed to match the archive; ignored when ludus_sysmon_download_latest is true. |
-| `ludus_sysmon_archive_sha256sum` | str | `00ecf1b46aec99299d3ae0bca79dc621458bd014b20b509d7c5c8e8c8611aa54` | no | SHA256 checksum of the bundled files/sysmon.zip archive; ignored when ludus_sysmon_download_latest is true. |
+| `ludus_sysmon_installer_version` | str | `15.3` | no | Version of the bundled files/sysmon.zip archive. Assumed to match the archive; ignored when ludus_sysmon_download_latest is true. |
+| `ludus_sysmon_archive_sha256sum` | str | `87b176c29e4be8a943136d5eec5ff1a2bc0089778722597b6d67caf1317dd2e1` | no | SHA256 checksum of the bundled files/sysmon.zip archive; ignored when ludus_sysmon_download_latest is true. |
 | `ludus_sysmon_eventlog_maxsize_gigabyte` | int | `1` | no | Maximum capacity of the Sysmon operational log in gigabytes (GB). This parameter defines the log's storage limit before it automatically overwrites the oldest events. Sysmon logs are stored in the Windows Event Log at Applications and Services Logs/Microsoft/Windows/Sysmon/Operational. |
 
 <!-- END ROLE STANDARD -->
